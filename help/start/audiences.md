@@ -26,6 +26,16 @@ You can activate these audiences to any destination supported by Adobe Experienc
 
 >[!NOTE]
 >
+>Before you create an audience with Federated Audience Composition, validate your source data warehouse for unsupported characters. Unsupported characters can cause audience creation to fail in Audience Portal.
+>
+>Review source data for:
+>* Backslash (`\`)
+>* Double quote (`"`) within a value
+>* Double quote followed by a comma (`"",`), for example: `""Nation Wide Financial"", Investment`
+>* Control characters such as `\u0000` and `\u0002`
+
+>[!NOTE]
+>
 >Audiences created using Adobe Federated Audience Composition cannot be edited. To make modifications to one of these audiences, you need to create a new audience using a composition.
 
 ## Access your audience in Adobe Experience Platform {#access-audience}
