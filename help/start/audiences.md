@@ -24,9 +24,9 @@ After executing the composition, the resulting audience is saved in Adobe Experi
 
 You can activate these audiences to any destination supported by Adobe Experience Platform. Learn how to work with destinations in [Adobe Experience Platform](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/home){target="_blank"} 
 
->[!NOTE]
+>[!IMPORTANT]
 >
->Before you create an audience with Federated Audience composition, ensure that the source data in your data warehouse meets data hygiene requirements. Unsupported characters in the source data can cause audience creation to fail in Audience Portal.
+>Before you create an audience with Federated Audience Composition, ensure that the source data in your data warehouse meets data hygiene requirements. Unsupported characters in the source data can cause audience creation to fail in Audience Portal.
 >
 >Some examples of unsupported characters include:
 >* Backslash (`\`)
