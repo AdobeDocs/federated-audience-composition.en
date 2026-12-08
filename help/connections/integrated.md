@@ -225,6 +225,7 @@ If you select **[!UICONTROL Basic authentication]**, you can add the following l
 | Field | Description |
 | ----- | ----------- |
 | Service account | The email address of your service account. For more information, please read the [Google Cloud service account documentation](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}. |
+| Key file path | Paste the complete JSON content of the Google Cloud service account key file exactly as downloaded from Google Cloud. Include the entire JSON object, from the opening curly brace (`{`) to the closing curly brace (`}`).<br><br>**Important:** The **Key file path** field expects the full JSON content of the service account key file, not a file path. Do not enter a file path, partial JSON content, or a modified version of the key file. |
 
 If you select **[!UICONTROL OAuth2 Authorization Code]**, you can add the following login information:
 
