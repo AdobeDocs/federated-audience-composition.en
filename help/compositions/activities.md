@@ -424,6 +424,8 @@ After adding your mappings, you can select the primary identity and namespace to
 
 Additionally, you can set the data expiration for the audience. The data expiration determines the number of days after which the audience membership will expire. The data expiration can range from 1 to 3650 days (10 years). By default, this value is set to 30.
 
+After you save an audience, you can use the External Audiences API to update properties of the external audience, including extending its data expiration date. Extend the expiration date to retain audience data beyond its current expiration date. For more information, see [update an external audience](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience) and [extend data expiration for an external audience](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration).
+
 +++
 
 #### Save fields {#save-fields}
