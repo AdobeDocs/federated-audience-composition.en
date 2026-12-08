@@ -26,9 +26,9 @@ You can activate these audiences to any destination supported by Adobe Experienc
 
 >[!NOTE]
 >
->Before you create an audience with Federated Audience Composition, validate your source data warehouse for unsupported characters. Unsupported characters can cause audience creation to fail in Audience Portal.
+>Before you create an audience with Federated Audience composition, ensure that the source data in your data warehouse meets data hygiene requirements. Unsupported characters in the source data can cause audience creation to fail in Audience Portal.
 >
->Review source data for:
+>Some examples of unsupported characters include:
 >* Backslash (`\`)
 >* Double quote (`"`) within a value
 >* Double quote followed by a comma (`"",`), for example: `""Nation Wide Financial"", Investment`
