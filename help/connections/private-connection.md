@@ -138,7 +138,7 @@ You can now configure your VPN tunnels in your Azure VNet Gateway. For more info
 
 ## Google Big Query {#gbq}
 
-To connect with Google Big Query, first create a Google Cloud Platform High Availability VPN gateway and a Cloud Router.
+To connect with Google Big Query, you'll first need to create a Google Cloud Platform High Availability VPN gateway and a cloud router.
 
 After configuring these resources, provide the following information to your Adobe Customer Care representative:
 
@@ -149,11 +149,3 @@ After configuring these resources, provide the following information to your Ado
 Adobe uses this information to establish the VPN tunnels required for the connection. Once the VPN tunnels are configured, Adobe provides the VPN tunnel public and private IP addresses, pre-shared keys, and autonomous system number required to complete the setup.
 
 You can now configure the VPN tunnels in your Google Cloud Platform account. For more information, see the Google Cloud documentation on [creating HA VPN connections guide](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws).
-
-### Key file path
-
-Paste the complete raw JSON content of the Google Cloud service account key file, exactly as downloaded from Google Cloud. Include the entire JSON object, from the opening curly brace (`{`) to the closing curly brace (`}`).
-
->[!IMPORTANT]
->
->The **Key file path** field expects the full JSON content of the service account key file, not the file path. Do not enter a file path, partial JSON content, or a modified version of the key file.
